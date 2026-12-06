@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Build artifacts & binaries
+build/
+*.o
+*.out
+
+# Runtime data & logs
+data/
+logs/
